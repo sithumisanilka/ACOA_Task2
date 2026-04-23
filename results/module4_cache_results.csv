@@ -1,0 +1,10 @@
+Scenario,Processes,Execution Time (s),Speedup,Efficiency,CPU Usage (%)
+True Sharing,2,5.8708,1.0,0.5,17.3
+False Sharing,2,0.9255,1.0,0.5,11.8
+Padded,2,0.8615,1.0,0.5,5.8
+True Sharing,4,11.8787,0.4942,0.1236,48.1
+False Sharing,4,1.4319,0.6463,0.1616,11.5
+Padded,4,1.3027,0.6613,0.1653,11.5
+True Sharing,8,24.6217,0.2384,0.0298,17.3
+False Sharing,8,2.59,0.3573,0.0447,20.0
+Padded,8,2.5535,0.3374,0.0422,7.7

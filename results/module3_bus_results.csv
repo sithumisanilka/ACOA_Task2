@@ -1,0 +1,9 @@
+Scenario,Processes,Execution Time (s),Bus Transfer Time (s),CPU Usage (%),Memory Usage (MB),Completed Transfers
+Contended,1,1.046,0.5,36.7,15.99,50
+Controlled,1,1.0336,0.5,29.1,16.0,50
+Contended,2,1.849,1.0,15.0,16.0,100
+Controlled,2,1.9678,1.0,66.7,16.01,100
+Contended,4,3.7234,2.0,13.5,16.01,200
+Controlled,4,3.5499,2.0,12.5,16.02,200
+Contended,8,7.0396,4.0,13.3,16.03,400
+Controlled,8,7.0363,4.0,20.0,16.04,400

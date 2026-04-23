@@ -1,0 +1,8 @@
+Method,Workers,Execution Time (s),Speedup,Efficiency,CPU Usage (%),Memory Usage (MB),Result Check
+Sequential,1,2.1335,1.0,1.0,18.0,15.58,575999865
+Threading,2,1.9868,1.0738,0.5369,2.0,15.64,575999865
+Threading,4,1.9945,1.0697,0.2674,19.2,15.64,575999865
+Threading,8,2.031,1.0505,0.1313,13.5,15.64,575999865
+Multiprocessing,2,1.4283,1.4937,0.7469,0.0,20.54,575999865
+Multiprocessing,4,1.2546,1.7005,0.4251,8.3,20.55,575999865
+Multiprocessing,8,1.662,1.2837,0.1605,3.9,20.55,575999865

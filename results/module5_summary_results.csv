@@ -1,0 +1,5 @@
+Module,Average Execution Time (s),Average CPU Usage (%),Average Memory Usage (MB)
+Module 1 - Parallelism,1.9083,14.61,17.81
+Module 2 - Scheduling,2.1705,12.69,20.58
+Module 3 - Bus,2.6369,14.14,18.41
+Module 4 - Cache Coherence,5.2551,10.73,0.0
